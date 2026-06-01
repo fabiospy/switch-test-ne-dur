@@ -1,0 +1,58 @@
+/* input {
+  border-radius: 99px;
+  width: 100px;
+  background-color: blue;
+  border: solid;
+  appearance:initial;
+}
+
+input::before {
+  content: "O";
+  background-color: red;
+  color: red;
+  scale: red;
+  border-radius: 999999px;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+
+.true {
+  display: flex;
+  justify-content: end;
+} */
+
+input {
+  padding: 4px 8px;
+  appearance: none;
+  border: 1px red solid;
+  border-radius: 999999px;
+  overflow: hidden;
+  width: 55px;
+  background-color: lightgrey;
+  transition: background-color ease-in-out 500ms;
+}
+
+input::before {
+  display: block;
+  content: " ";
+  width: 16px;
+  height: 16px;
+  border-radius: 99999px;
+  background-color: white;
+}
+
+input:checked {
+  background-color: red;
+}
+
+input:checked::before {
+  transform: translateX(20px);
+  background-color: white;
+}
+
+
+
